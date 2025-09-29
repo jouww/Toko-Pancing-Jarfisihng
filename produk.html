@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produk - Jarfishing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body class="bg-gray-100">
+    <!-- Navbar -->
+    <header
+      class="bg-gray-800 text-white p-4 flex items-center justify-between"
+    >
+      <a href="index.html" class="text-xl font-bold">🎣 Jarfishing</a>
+
+      <div class="flex-1 mx-4 hidden md:block">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Cari produk..."
+          class="w-full px-3 py-1 rounded text-black"
+        />
+      </div>
+
+      <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+
+      <nav id="menuNav" class="hidden md:flex space-x-4">
+        <a href="index.html" class="hover:text-yellow-400">Beranda</a>
+        <a href="produk.html" class="hover:text-yellow-400 font-bold">Produk</a>
+        <a href="tentang.html" class="hover:text-yellow-400">Tentang</a>
+        <a href="kontak.html" class="hover:text-yellow-400">Kontak</a>
+        <a href="cart.html" class="relative bg-yellow-500 px-3 py-1 rounded"
+          >🛒
+          <span
+            id="cartCount"
+            class="absolute -top-2 -right-2 bg-red-600 text-xs px-2 rounded-full"
+            >0</span
+          >
+        </a>
+      </nav>
+    </header>
+
+    <!-- Menu Mobile -->
+    <nav
+      id="menuMobile"
+      class="hidden flex-col bg-gray-700 text-white p-4 space-y-2 md:hidden"
+    >
+      <a href="index.html" class="hover:text-yellow-400">Beranda</a>
+      <a href="produk.html" class="hover:text-yellow-400 font-bold">Produk</a>
+      <a href="tentang.html" class="hover:text-yellow-400">Tentang</a>
+      <a href="kontak.html" class="hover:text-yellow-400">Kontak</a>
+      <a
+        href="cart.html"
+        class="relative bg-yellow-500 px-3 py-1 rounded inline-block w-fit"
+        >🛒
+        <span
+          id="cartCountMobile"
+          class="absolute -top-2 -right-2 bg-red-600 text-xs px-2 rounded-full"
+          >0</span
+        >
+      </a>
+    </nav>
+
+    <!-- Produk -->
+    <main class="max-w-6xl mx-auto p-6">
+      <h1 class="text-2xl font-bold mb-6">Daftar Produk</h1>
+      <div id="productList" class="grid md:grid-cols-3 gap-6">
+        <!-- Produk dari script.js -->
+      </div>
+    </main>
+  </body>
+</html>
